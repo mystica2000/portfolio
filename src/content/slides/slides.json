@@ -1,8 +1,8 @@
 [
   {
     "id": 1,
-    "description": "Sep. 2025 - delivered a talk on Running On-Device AI Models on android using capacitor, angular, transformer.js at ngIndia Chennai Meetup",
-    "link": "https://github.com/mystica2000/slides/blob/main/ondevice.pdf"
+    "description": "Nov. 2022 - delivered a talk on Data Analysis in Io(B)T at a DRDO Sponsored One Week Workshop On 'Blockchain Assisted Secured Data Analytics In Internet Of Battlefield Things (ioBt)'",
+    "link": "https://github.com/mystica2000/slides/blob/main/iobt.pdf"
   },
   {
     "id": 2,
@@ -11,7 +11,12 @@
   },
   {
     "id": 3,
-    "description": "Nov. 2022 - delivered a talk on Data Analysis in Io(B)T at a DRDO Sponsored One Week Workshop On 'Blockchain Assisted Secured Data Analytics In Internet Of Battlefield Things (ioBt)'",
-    "link": "https://github.com/mystica2000/slides/blob/main/iobt.pdf"
+    "description": "Sep. 2025 - delivered a talk on Running On-Device AI Models on android using capacitor, angular, transformer.js at ngIndia Chennai Meetup",
+    "link": "https://github.com/mystica2000/slides/blob/main/ondevice.pdf"
+  },
+  {
+    "id": 4,
+    "description": "Nov. 2026 - delivered a talk on Offline AI at AI India 2nd Edition 2026",
+    "link": "https://github.com/mystica2000/slides/blob/main/Running%20Offline%20AI%20on%20Mobile%20Devices%20(2).pdf"
   }
 ]

@@ -1,6 +1,10 @@
 ---
 import { getCollection } from "astro:content";
-const slides = await getCollection("slides");
+
+const slides = (await getCollection("slides")).sort(
+  (a, b) => Number(b.id) - Number(a.id)
+);
+
 ---
 
 <section>
